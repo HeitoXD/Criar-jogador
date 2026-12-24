@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="titulos">
+            <h1>Sobre o site!</h1>
+            <p>Sobre o site e detalhes sobre atributos.</p>
+        </div>
+        <div class="botoestopo">
+            <button onclick="window.location.href='../index.html'">Voltar</button>
+        </div>
+    </header>
+    <main>
+        <section class="bloco-texto">
+            <h2>Site simples para criar a carta de seu jogador. Você escolhe nome, idade, altura, peso, dentre outros,
+                para assim poder criar a a carta do seu jeito.</h2>
+            <div class="conteudo">
+                <h3>Sobre os atributos:</h3>
+                <ul class="linha2">
+                    <li>Nome: Até 13 caracteres;</li>
+                    <li>Idade: Máxima de 99 anos;</li>
+                    <li>Nacionalidade: De base temos 8;</li>
+                    <li>Altura: No formato 0.00 m;</li>
+                    <li>Número: Do 0 até o 99;</li>
+                    <li>Pé: Escolha entre esquerdo, direito e ambidestro.</li>
+                </ul>
+                <h3>Posições, Habilidades, Playstyles e GER:</h3>
+                <p>O site disponibiliza 16 posições, cada uma contendo Habilidades e Playstyles que favorecem o GER e/ou
+                    o atrapalham. O site disponibiliza 22 Habilidades e 12 Playstyles, no total.</p>
+                <p>O GER te eu valor mínimo padrão de 60 e o máximo de 99 e é calculado pela relação entre a altuado
+                    jogador e pelas Habilidades e Playstyles que favorecem a posição do jogador.</p>
+                <h3>Sobre o cálculo do GER pela altura do jogador (pode ter soma de até 3 pontos no GER):</h3>
+                <ul class="linha2">
+                    <li>Caso altura maior ou igual a 1 metro e menor que 1.5 metros: O GER não tem mudaças;</li>
+                    <li>Caso altura maior ou igual a 1.5 metros e menor que 1.8 metros: O GER é aumentado em um ponto;
+                    </li>
+                    <li>Caso altura maior ou igual a 1.8 metros e menor que 2 metros: O GER é aumentado em dois pontos;
+                    </li>
+                    <li>Caso altura maior ou igual a 2 metros e menor que 2.5 metros: O GER é aumentado em três pontos;
+                    </li>
+                    <li>Caso altura menor que 1 metro ou maior que 2.5 metros: O GER sofre uma diminuição em cinco
+                        pontos.</li>
+                </ul>
+                <h3>Habilidades e posições:</h3>
+                <p>Tanto em Habilidades, quanto em Playstyles, as ótimas somam 18 no GER, as boas somam 9 e as ruins somam 4.</p>
+                <ul class="linha">
+                    <li>Caso posição ser GOL:</li>
+                    <ul class="dentro">
+                        <li>Habilidades ótimas para a posição: Elasticidade, Reflexos, Manejo de bola e Equilíbrio;</li>
+                        <li>Habilidades boas para a posição: Interceptação, Passe, Lançamento, Visão de jogo, Agilidade, Velocidade, Desarme, Finalização e Controle de bola;</li>
+                        <li>Habildades ruins para a posição: Marcação, Carrinho, Cobrança de falta, Cruzamento, Cobrança de pênalti, Cabeceio, Chute colocado, Drible e Fintas</li>
+                    </ul>
+                    <li>Caso a posição ser uma entre ZAG, LIB, LD, LE, ALD ou ALE:</li>
+                    <ul class="dentro">
+                        <li>Habilidades ótimas para as posições: Marcação, Interceptação, Cabeceio, Carrinho, Desarme, Agilidade, Equilíbrio, Velocidade e Controle de bola;</li>
+                        <li>Habilidades boas para as posições: Visão de jogo, Cobrança de pênalti, Fintas, Chute colocado, Drible, Passe, Lançamento, Cruzamento, Cobrança de falta e Finalização;</li>
+                        <li>Habildades ruins para as posições: Elasticidade, Reflexos e Manejo de bola.</li>
+                    </ul>
+                    <li>Caso a posição ser uma entre VOL, MC, ME, MD ou MEI:</li>
+                    <ul class="dentro">
+                        <li>Habilidades ótimas para as posições: Marcação, Interceptação, Visão de jogo, Chute colocado, Cruzamento, Lançamento, Agilidade, Desarme, Passe, Fintas, Controle de bola, Cobrança de falta, Equilíbrio, Velocidade, Drible e Finalização;</li>
+                        <li>Habilidades boas para as posições: Carrinho, Cabeceio e Cobrança de pênalti;</li>
+                        <li>Habildades ruins para as posições: Elasticidade, Reflexos e Manejo de bola.</li>
+                    </ul>
+                    <li>Caso a posição ser uma entre PE, PD, SA ou CA:</li>
+                    <ul class="dentro">
+                        <li>Habilidades ótimas para as posições: Cobrança de falta, Visão de jogo, Cruzamento, Lançamento, Passe, Cobrança de pênalti, Cabeceio, Chute colocado, Finalização, Controle de bola, Agilidade, Equilíbrio, Fintas, Velocidade e Drible</li>
+                        <li>Habilidades boas para as posições: Desarme, Marcação e Interceptação;</li>
+                        <li>Habildades ruins para as posições: Elasticidade, Reflexos, Manejo de bola e Carrinho.</li>
+                    </ul>
+                </ul>
+                <h3>Playstyles e posições:</h3>
+                <ul class="linha">
+                    <li>Caso posição ser GOL:</li>
+                    <ul class="dentro">
+                        <li>Playstyles ótimos para a posição: Capitão, Chute forte, Muralha ou Saída do gol ou Goleiro-linha;</li>
+                        <li>Playstyles bons para a posição: Especialista em trivela, Ladrão de bola, Cabeceador nato ou Mestre das curvas;</li>
+                        <li>Playstyles ruins para a posição: Malabarista, Velocista ou Tiki-Taka.</li>
+                    </ul>
+                    <li>Caso a posição ser uma entre ZAG, LIB, LD, LE, ALD ou ALE:</li>
+                    <ul class="dentro">
+                        <li>Playstyles ótimos para as posições: Cabeceador nato, Muralha, Capitão, Ladrão de bola, Velocista ou Chute forte;</li>
+                        <li>Playstyles bons para as posições: Mestre das curvas, Tiki-Taka, Especialista em trivela ou Malabarista;</li>
+                        <li>Playstyles ruins para as posições: Saída do gol ou Goleiro-linha.</li>
+                    </ul>
+                    <li>Caso a posição ser uma entre VOL, MC, ME, MD ou MEI:</li>
+                    <ul class="dentro">
+                        <li>Playstyles ótimos para as posições: Tiki-Taka, Malabarista, Ladrão de bola, Capitão, ou Velocista;</li>
+                        <li>Playstyles bons para as posições: Mestre das curvas, Chute forte, Cabeceador nato, Muralha ou Especialista em trivela;</li>
+                        <li>Playstyles ruins para as posições: Saída do gol ou Goleiro-linha.</li>
+                    </ul>
+                    <li>Caso a posição ser uma entre PE, PD, SA ou CA:</li>
+                    <ul class="dentro">
+                        <li>Playstyles ótimos para as posições: Tiki-Taka, Velocista, Especialista em trivela, Cabeceador nato, Malabarista, Ladrão de bola, Capitão ou Chute forte;</li>
+                        <li>Playstyles bons para as posições: Muralha;</li>
+                        <li>Playstyles ruins para as posições: Saída do gol ou Goleiro-linha.</li>
+                    </ul>
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

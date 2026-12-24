@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crie seu jogador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="titulos">
+            <h1>Crie seu jogador!</h1>
+            <p>Nesta aplicação você poderá criar seu próprio jogador.</p>
+        </div>
+        <div class="botoestopo">
+            <button onclick="reiniciar()">Reinciar</button>
+            <button onclick="window.location.href='sobre/index.html'">Sobre</button>
+        </div>
+    </header>
+    <main>
+        <section class="aba-criar">
+            <h2>Criar jogador</h2>
+            <p>Preencha as informações abaixo para criar um novo jogador</p>
+            <h4>________________________________________________________________________</h4>
+            <form action="criar">
+                <section id="parteum">
+                    <label for="nome">Nome do jogador:</label>
+                    <input type="text" id="nome" placeholder="Nome..." maxlength="13">
+
+                    <label for="nacionalidade">Nacionalidade do jogador</label>
+                    <select id="nacionalidade">
+                        <option disabled selected value="base">Selecione a nacionalidade...</option>
+                        <option value="brasil">Brasil</option>
+                        <option value="argentina">Argentina</option>
+                        <option value="franca">França</option>
+                        <option value="espanha">Espanha</option>
+                        <option value="irlanda">Irlanda</option>
+                        <option value="reino-unido">Reino Unido</option>
+                        <option value="russia">Rússia</option>
+                        <option value="usa">Estados Unidos</option>
+                    </select>
+
+                    <label for="idade">Idade do jogador:</label>
+                    <input type="number" id="idade" placeholder="Idade..." min="17" max="99">
+                </section>
+
+                <section id="partedois">
+                    <label for="altura">Altura do jogador:</label>
+                    <input type="number" id="altura" placeholder="Altura (0.00)..." step="0.01" min="1.00" max="2.50">
+
+                    <label for="numero">Número do jogador:</label>
+                    <input type="number" id="numero" placeholder="Número..." min="0" max="99">
+
+                    <label for="pe">Melhor pé do jogador:</label>
+                    <select id="pe">
+                        <option disabled selected value="base">Selecione o pé...</option>
+                        <option value="Direito">Direito</option>
+                        <option value="Ambidestro">Ambidestro</option>
+                    </select>
+                </section>
+
+                <section id="partetres">
+                    <label for="posicao">Posição principal do jogador:</label>
+                    <select id="posicao">
+                        <option disabled selected value="base">Selecione a posição...</option>
+                        <option value="GOL">Goleiro (GOL)</option>
+                        <optgroup label="Defesa">
+                            <option value="ZAG">Zagueiro (ZAG)</option>
+                            <option value="LIB">Libero (LIB)</option>
+                            <option value="LD">Lateral-direito (LD)</option>
+                            <option value="LE">Lateral-esquerdo (LE)</option>
+                            <option value="ALD">Ala-direito (ALD)</option>
+                            <option value="ALE">Ala-esquerdo (ALE)</option>
+                        </optgroup>
+                        <optgroup label="Meio-campo">
+                            <option value="VOL">Volante (VOL)</option>
+                            <option value="MC">Meia-central (MC)</option>
+                            <option value="ME">Meia-esquerda (ME)</option>
+                            <option value="MD">Meia-direita (MD)</option>
+                            <option value="MEI">Meia-atacante (MEI)</option>
+                        </optgroup>
+                        <optgroup label="Ataque">
+                            <option value="PE">Ponta-esquerda (PE)</option>
+                            <option value="PD">Ponta-direita (PD)</option>
+                            <option value="SA">Segundo atacante (SA)</option>
+                            <option value="CA">Centroavante (CA)</option>
+                        </optgroup>
+                    </select>
+
+                    <label for="habilidade">Habilidade principal do jogador:</label>
+                    <select id="habilidade">
+                        <option disabled selected value="base">Selecione a habilidade...</option>
+                        <optgroup label="Habilidades do goleiro">
+                            <option value="Elasticidade">Elasticidade</option>
+                            <option value="Reflexos">Reflexos</option>
+                            <option value="Manejo de bola">Manejo de bola</option>
+                        </optgroup>
+                        <optgroup label="Defesa e marcação">
+                            <option value="Desarme">Desarme</option>
+                            <option value="Carrinho">Carrinho</option>
+                            <option value="Interceptação">Interceptação</option>
+                            <option value="Marcação">Marcação</option>
+                        </optgroup>
+                        <optgroup label="Passe e criação">
+                            <option value="Passe">Passe curto</option>
+                            <option value="Lançamento">Lançamento</option>
+                            <option value="Cruzamento">Cruzamento</option>
+                            <option value="Visão de jogo">Visão de jogo</option>
+                            <option value="Cobrança de falta">Cobrança de falta</option>
+                        </optgroup>
+                        <optgroup label="Ataque e chute">
+                            <option value="Finalização">Finalização</option>
+                            <option value="Chute colocado">Chute colocado</option>
+                            <option value="Cabeçeio">Cabeceio</option>
+                            <option value="Cobrança de pênalti">Cobrança de pênalti</option>
+                        </optgroup>
+                        <optgroup label="Drible e controle">
+                            <option value="Drible">Drible</option>
+                            <option value="Controle de bola">Controle de bola</option>
+                            <option value="Velocidade">Velocidade</option>
+                            <option value="Fintas">Fintas</option>
+                            <option value="Equilíbrio">Equilíbrio</option>
+                            <option value="Agilidade">Agilidade</option>
+                        </optgroup>
+                    </select>
+
+                    <label for="playstyle">Playstyle do jogador:</label>
+                    <select id="playstyle">
+                        <option disabled selected value="base">Selecione o playstyle...</option>
+                        <option value="Capitão">Capitão</option>
+                        <option value="Mestre das curva">Mestre das curva</option>
+                        <option value="Chute forte">Chute forte</option>
+                        <option value="Tiki-Taka">Tiki-Taka</option>
+                        <option value="Muralha">Muralha</option>
+                        <option value="Velocista">Velocista</option>
+                        <option value="Saida do gol">Saída do gol</option>
+                        <option value="Goleiro-linha">Goleiro-linha</option>
+                        <option value="Especialista em trivela">Especialista em trivela</option>
+                        <option value="Cabeceador nato">Cabeceador nato</option>
+                        <option value="Malabarista">Malabarista</option>
+                        <option value="Ladrão de bola">Ladrão de bola</option>
+                    </select>
+                </section>
+
+                <button type="button" onclick="calcular()" id="enviar">Criar jogador</button>
+            </form>
+        </section>
+
+        <section class="aba-carta">
+            <h3>Carta do jogador:</h3>
+            <section class="carta">
+                <div id="geral-carta">
+                    <div id="over">
+                        <h5 id="geral">60</h5>
+                        <h6>ger</h6>
+                        <p id="numero-carta">0</p>
+                    </div>
+                    <img id="nacionalidade-saida" src="imagens/silhueta-bandeira.png" alt="Nacionalidade">
+                </div>
+                <section class="conteudo-carta">
+                    <p id="nome-jogador">Nome</p>
+                    <section class="atributos">
+                        <p id="idade-carta">Idade</p>
+                        <p id="posicao-carta">Posição</p>
+                        <p id="altura-carta">Altura</p>
+                        <p id="pe-carta">Melhor Pé</p>
+                    </section>
+                    <p id="linha-carta">________________</p>
+                    <section class="estilos-carta">
+                        <p id="habilidade-carta">Melhor Habilidade</p>
+                        <p id="plastyle-carta">Melhor Playstyle</p>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
